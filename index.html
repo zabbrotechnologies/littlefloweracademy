@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Flower Academy — Planting Little Dreams, Growing Bright Futures</title>
+  <meta name="description" content="Little Flower Academy is a joyful educational learning academy for children ages 2 to 10+. Nurturing curiosity, creativity, and confidence through experiential learning.">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:title" content="Little Flower Academy — Children's Educational Academy">
+  <meta property="og:description" content="Planting Little Dreams, Growing Bright Futures. Explore our child-centric learning journey, creative arts, and STEM discovery.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23FFC94A'><circle cx='12' cy='12' r='4'/><path d='M12 2a4 4 0 0 0-4 4v1a4 4 0 0 0 8 0V6a4 4 0 0 0-4-4zm-8 8a4 4 0 0 0 4 4h1a4 4 0 0 0 0-8H8a4 4 0 0 0-4 4zm14-4h-1a4 4 0 0 0 0 8h1a4 4 0 0 0 4-4 4 4 0 0 0-4-4zm-6 10a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4v-1a4 4 0 0 0-4-4z' fill='%23F47778'/></svg>">
+
+  <!-- Google Fonts: Fredoka (Headings) & Nunito (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito+Sans:wght@600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       SECTION 01: NAVIGATION BAR
+       ======================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-container">
+      <!-- Brand Logo -->
+      <a href="#hero" class="brand-logo" aria-label="Little Flower Academy Home">
+        <div class="logo-symbol">
+          <!-- Flower Blossoming Out of Open Book SVG -->
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Open Book Base -->
+            <path d="M4 23C7.5 21.5 12 21.5 16 23.5C20 21.5 24.5 21.5 28 23V9C24.5 7.5 20 7.5 16 9.5C12 7.5 7.5 7.5 4 9V23Z" fill="#FFF9EE" stroke="#48215F" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M16 9.5V23.5" stroke="#48215F" stroke-width="1.8" stroke-linecap="round"/>
+            <!-- Flower Blossom Sprouting Up -->
+            <circle cx="16" cy="7" r="2.2" fill="#FFC94A"/>
+            <path d="M16 4.8C16 4.8 14.5 3 13 4C11.5 5 13.5 6.5 14.2 6.8" stroke="#F47778" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M16 4.8C16 4.8 17.5 3 19 4C20.5 5 18.5 6.5 17.8 6.8" stroke="#F47778" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M16 9.2C16 7.5 16 7 16 7" stroke="#72A96A" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Little Flower</span>
+          <span class="brand-subtitle">Academy</span>
+        </div>
+      </a>
+
+      <!-- Center Desktop Navigation -->
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#philosophy" class="nav-link">About Us</a>
+        <a href="#programs" class="nav-link">Programs</a>
+        <a href="#activities" class="nav-link">Activities</a>
+        <a href="#approach" class="nav-link">Our Approach</a>
+      </nav>
+
+      <!-- Right Action CTAs -->
+      <div class="nav-actions">
+        <button class="btn btn-primary btn-sm open-enroll-modal" aria-label="Enroll Now">
+          Enroll Now
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.2" fill="none">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Open Navigation Menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2.2" fill="none">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+    <div>
+      <div class="drawer-header">
+        <div class="brand-logo">
+          <div class="logo-symbol">
+            <svg viewBox="0 0 32 32" fill="none" width="24" height="24">
+              <path d="M4 23C7.5 21.5 12 21.5 16 23.5C20 21.5 24.5 21.5 28 23V9C24.5 7.5 20 7.5 16 9.5C12 7.5 7.5 7.5 4 9V23Z" fill="#FFF9EE" stroke="#48215F" stroke-width="1.8"/>
+              <circle cx="16" cy="7" r="2.2" fill="#FFC94A"/>
+            </svg>
+          </div>
+          <span class="brand-title">Little Flower</span>
+        </div>
+        <button class="drawer-close" id="drawerClose" aria-label="Close Navigation Menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.2" fill="none">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="drawer-nav">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#philosophy" class="nav-link">About Us</a>
+        <a href="#programs" class="nav-link">Programs</a>
+        <a href="#activities" class="nav-link">Activities</a>
+        <a href="#approach" class="nav-link">Our Approach</a>
+      </nav>
+    </div>
+
+    <div>
+      <button class="btn btn-primary open-enroll-modal" style="width: 100%;">
+        Enroll Now →
+      </button>
+    </div>
+  </aside>
+
+  <!-- ========================================================================
+       SECTION 02: HERO — A WORLD OF LITTLE WONDERS
+       ======================================================================== -->
+  <section class="hero-section" id="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Hero Text Content -->
+        <div class="hero-content reveal-fade-up">
+          <div class="hero-badge">
+            <span class="sparkle">✨</span>
+            <span>Early Learning for a Brighter Tomorrow</span>
+            <span class="sparkle">✨</span>
+          </div>
+
+          <h1 class="hero-title">
+            Planting Curiosity,
+            <span class="title-accent">Growing Futures</span>
+          </h1>
+
+          <p class="hero-description">
+            A joyful learning space where little minds explore, create, and grow into confident lifelong learners. Every child has a world of possibilities within them.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#programs" class="btn btn-primary">
+              Explore Programs
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.2" fill="none">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <button class="btn btn-secondary open-story-modal">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+              Our Story
+            </button>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="hero-trust-row">
+            <div class="trust-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Ages 2 – 10+ Years</span>
+            </div>
+            <div class="trust-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Joyful Experiential Learning</span>
+            </div>
+            <div class="trust-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>1:5 Dedicated Ratio</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Composition -->
+        <div class="hero-visual-wrapper reveal-scale-up delay-200">
+          <div class="hero-glow-bg"></div>
+
+          <!-- Floating Pill Badge 1 -->
+          <div class="hero-floating-pill hero-pill-1 animate-float">
+            <div class="hero-pill-icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <div class="hero-pill-text">
+              <strong>Storybook World</strong>
+              <span>Imagination & Wonder</span>
+            </div>
+          </div>
+
+          <!-- Main Hero Artwork: Child with Glowing Book & Castle -->
+          <img
+            src="images/hero-illustration.png"
+            alt="Little girl smiling warmly over a glowing open magical storybook with a fairytale castle rising from its pages"
+            class="hero-main-img"
+            width="795"
+            height="360"
+            loading="eager"
+          >
+
+          <!-- Floating Pill Badge 2 -->
+          <div class="hero-floating-pill hero-pill-2 animate-float-slow">
+            <div class="hero-pill-icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </div>
+            <div class="hero-pill-text">
+              <strong>Loving Care</strong>
+              <span>Safe & Supportive</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Wave Divider: To Mint Section -->
+  <div class="wave-divider wave-from-white wave-to-mint" aria-hidden="true">
+    <div class="wave-track">
+      <div class="wave-layer wave-back">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,55 C 240,25 560,90 840,40 C 1060,0 1260,80 1440,55 C 1680,25 2000,90 2280,40 C 2500,0 2700,80 2880,55 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-mid">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,42 C 200,85 450,10 700,60 C 950,105 1200,15 1440,42 C 1640,85 1890,10 2140,60 C 2390,105 2640,15 2880,42 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-front">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,30 C 280,80 520,5 780,50 C 1040,95 1240,15 1440,30 C 1720,80 1960,5 2220,50 C 2480,95 2680,15 2880,30 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SECTION 03: OUR PHILOSOPHY — THE LEARNING TREE
+       ======================================================================== -->
+  <section class="section-wrapper philosophy-section" id="philosophy">
+    <div class="container">
+      <div class="section-header reveal-fade-up">
+        <div class="section-eyebrow">
+          <span>🌱</span> Our Philosophy
+        </div>
+        <h2 class="section-title">A World of Learning Under One Roof</h2>
+        <p class="section-subtitle">
+          More than a school — it is a playful learning ecosystem that nurtures curiosity, creativity, and character. Every child grows differently, beautifully.
+        </p>
+      </div>
+
+      <div class="philosophy-layout">
+        <!-- Interactive Sidebar Values List -->
+        <div class="philosophy-content-col reveal-left">
+          <div class="values-pills-list" role="tablist" aria-label="Little Flower Learning Principles">
+            <!-- 1. Learning -->
+            <button class="value-pill-btn active" data-topic="learning" data-value="learning" role="tab" aria-selected="true" aria-controls="treeActiveCard">
+              <div class="value-btn-icon" aria-hidden="true">📖</div>
+              <div class="value-btn-text">
+                <h4>Learning</h4>
+                <p>Curiosity-led questions, storytelling, and real discovery.</p>
+              </div>
+              <div class="value-btn-indicator" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </div>
+            </button>
+
+            <!-- 2. Creativity -->
+            <button class="value-pill-btn" data-topic="creativity" data-value="creativity" role="tab" aria-selected="false" aria-controls="treeActiveCard">
+              <div class="value-btn-icon" aria-hidden="true">🎨</div>
+              <div class="value-btn-text">
+                <h4>Creativity</h4>
+                <p>Expressive painting, messy play, drama, and invention.</p>
+              </div>
+              <div class="value-btn-indicator" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </div>
+            </button>
+
+            <!-- 3. Growth -->
+            <button class="value-pill-btn" data-topic="growth" data-value="growth" role="tab" aria-selected="false" aria-controls="treeActiveCard">
+              <div class="value-btn-icon" aria-hidden="true">🌱</div>
+              <div class="value-btn-text">
+                <h4>Growth</h4>
+                <p>Self-paced confidence, emotional resilience, and patience.</p>
+              </div>
+              <div class="value-btn-indicator" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </div>
+            </button>
+
+            <!-- 4. Friendship -->
+            <button class="value-pill-btn" data-topic="friendship" data-value="friendship" role="tab" aria-selected="false" aria-controls="treeActiveCard">
+              <div class="value-btn-icon" aria-hidden="true">🤝</div>
+              <div class="value-btn-text">
+                <h4>Friendship</h4>
+                <p>Empathy, teamwork, sharing, and lasting social bonds.</p>
+              </div>
+              <div class="value-btn-indicator" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </div>
+            </button>
+
+            <!-- 5. Values -->
+            <button class="value-pill-btn" data-topic="values" data-value="values" role="tab" aria-selected="false" aria-controls="treeActiveCard">
+              <div class="value-btn-icon" aria-hidden="true">❤️</div>
+              <div class="value-btn-text">
+                <h4>Values</h4>
+                <p>Kindness, honesty, gratitude, and respect for nature.</p>
+              </div>
+              <div class="value-btn-indicator" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Tree Centerpiece with 5 Interactive Hanging Wooden Tags -->
+        <div class="tree-visual-container reveal-right delay-200">
+          <div class="learning-tree-scene">
+            <img
+              src="images/tree_without_tag.png"
+              class="learning-tree-image"
+              alt="Little Flower Academy Learning Tree"
+              width="1536"
+              height="1024"
+              loading="lazy"
+            >
+
+            <!-- Tag 1: Learning (Top-Center) -->
+            <button class="tree-tag tag-learning active" data-topic="learning" aria-label="Learning: Curiosity-led questions, storytelling, and real discovery">
+              <img src="images/tag-1.png" alt="Learning wooden hanging signboard" loading="lazy">
+            </button>
+
+            <!-- Tag 2: Creativity (Upper-Left) -->
+            <button class="tree-tag tag-creativity" data-topic="creativity" aria-label="Creativity: Expressive painting, messy play, drama, and invention">
+              <img src="images/tag-2.png" alt="Creativity wooden hanging signboard" loading="lazy">
+            </button>
+
+            <!-- Tag 4: Growth (Upper-Right) -->
+            <button class="tree-tag tag-growth" data-topic="growth" aria-label="Growth: Self-paced confidence, emotional resilience, and patience">
+              <img src="images/tag-4.png" alt="Growth wooden hanging signboard" loading="lazy">
+            </button>
+
+            <!-- Tag 5: Friendship (Lower-Left) -->
+            <button class="tree-tag tag-friendship" data-topic="friendship" aria-label="Friendship: Empathy, teamwork, sharing, and lasting social bonds">
+              <img src="images/tag-5.png" alt="Friendship wooden hanging signboard" loading="lazy">
+            </button>
+
+            <!-- Tag 3: Values (Lower-Right) -->
+            <button class="tree-tag tag-values" data-topic="values" aria-label="Values: Kindness, honesty, gratitude, and respect for nature">
+              <img src="images/tag-3.png" alt="Values wooden hanging signboard" loading="lazy">
+            </button>
+          </div>
+
+          <!-- Dynamic Active Explanation Box (Synchronized with principles) -->
+          <div class="tree-active-card" id="treeActiveCard" role="region" aria-live="polite">
+            <div class="tree-active-icon-wrap">
+              <div class="tree-active-icon" id="treeActiveIcon">📖</div>
+            </div>
+            <div class="tree-active-text">
+              <div class="tree-active-header">
+                <span class="tree-active-badge" id="treeActiveBadge">Learning Pillar</span>
+                <h4 id="treeActiveTitle">Joyful Learning</h4>
+              </div>
+              <p id="treeActiveText">
+                Fostering lifelong curiosity through story-led discovery, scientific inquiry and spontaneous questions. We make knowledge a joyful adventure rather than a chore.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Wave Divider: Philosophy to Programs -->
+  <div class="wave-divider wave-from-mint wave-to-white" aria-hidden="true">
+    <div class="wave-track">
+      <div class="wave-layer wave-back">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,55 C 240,25 560,90 840,40 C 1060,0 1260,80 1440,55 C 1680,25 2000,90 2280,40 C 2500,0 2700,80 2880,55 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-mid">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,42 C 200,85 450,10 700,60 C 950,105 1200,15 1440,42 C 1640,85 1890,10 2140,60 C 2390,105 2640,15 2880,42 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-front">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,30 C 280,80 520,5 780,50 C 1040,95 1240,15 1440,30 C 1720,80 1960,5 2220,50 C 2480,95 2680,15 2880,30 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SECTION 04: LEARNING JOURNEY — OUR PROGRAMS
+       ======================================================================== -->
+  <section class="section-wrapper programs-section" id="programs">
+    <div class="container">
+      <div class="section-header reveal-fade-up">
+        <div class="section-eyebrow">
+          <span>👣</span> Our Programs
+        </div>
+        <h2 class="section-title">A Learning Journey for Every Child</h2>
+        <p class="section-subtitle">
+          Every little step leads to something wonderful. Represented as milestones along your child's developmental path, each program nurtures key stages of growth.
+        </p>
+      </div>
+
+      <div class="journey-path-container">
+        <!-- Stepping Stones Milestone Cards -->
+        <div class="journey-stones-row">
+          <!-- Milestone 1: Early Learning -->
+          <div class="milestone-card reveal-fade-up">
+            <div class="milestone-stone-visual">
+              <img src="images/milestone-early-learning.png" alt="Milestone Stone: Early Learning (2-4 Years)" width="220" height="154" loading="lazy">
+            </div>
+            <div class="milestone-body">
+              <div>
+                <span class="milestone-age-tag">2 – 4 Years</span>
+                <h3 class="milestone-title">Early Learning</h3>
+                <p class="milestone-desc">Sensory exploration, gentle routines, language building, and motor joy.</p>
+              </div>
+              <button class="milestone-explore-btn" data-program="early">
+                Explore More →
+              </button>
+            </div>
+          </div>
+
+          <!-- Milestone 2: Foundational Skills -->
+          <div class="milestone-card reveal-fade-up delay-100">
+            <div class="milestone-stone-visual">
+              <img src="images/milestone-foundational-skills.png" alt="Milestone Stone: Foundational Skills (4-6 Years)" width="226" height="156" loading="lazy">
+            </div>
+            <div class="milestone-body">
+              <div>
+                <span class="milestone-age-tag">4 – 6 Years</span>
+                <h3 class="milestone-title">Foundational Skills</h3>
+                <p class="milestone-desc">Early phonics, number sense, fine motor mastery, and collaborative play.</p>
+              </div>
+              <button class="milestone-explore-btn" data-program="foundational">
+                Explore More →
+              </button>
+            </div>
+          </div>
+
+          <!-- Milestone 3: Creative Explorers -->
+          <div class="milestone-card reveal-fade-up delay-200">
+            <div class="milestone-stone-visual">
+              <img src="images/milestone-creative-explorers.png" alt="Milestone Stone: Creative Explorers (6-8 Years)" width="236" height="156" loading="lazy">
+            </div>
+            <div class="milestone-body">
+              <div>
+                <span class="milestone-age-tag">6 – 8 Years</span>
+                <h3 class="milestone-title">Creative Explorers</h3>
+                <p class="milestone-desc">Project-based learning, visual arts, theater, storytelling, and problem solving.</p>
+              </div>
+              <button class="milestone-explore-btn" data-program="creative">
+                Explore More →
+              </button>
+            </div>
+          </div>
+
+          <!-- Milestone 4: STEM Discoverers -->
+          <div class="milestone-card reveal-fade-up delay-300">
+            <div class="milestone-stone-visual">
+              <img src="images/milestone-stem-discoverers.png" alt="Milestone Stone: STEM Discoverers (8+ Years)" width="236" height="158" loading="lazy">
+            </div>
+            <div class="milestone-body">
+              <div>
+                <span class="milestone-age-tag">8+ Years</span>
+                <h3 class="milestone-title">STEM Discoverers</h3>
+                <p class="milestone-desc">Hands-on science experiments, robotics, logic puzzles, and astronomy.</p>
+              </div>
+              <button class="milestone-explore-btn" data-program="stem">
+                Explore More →
+              </button>
+            </div>
+          </div>
+
+          <!-- Milestone 5: Confident Learners Ahead Signpost -->
+          <div class="milestone-signpost-card reveal-fade-up delay-400">
+            <div class="milestone-signpost-visual">
+              <img src="images/milestone-signpost.png" alt="Wooden milestone signpost pointing to Confident Learners Ahead" width="148" height="195" loading="lazy">
+            </div>
+            <div class="signpost-badge-box">
+              <h4>Lifelong Readiness</h4>
+              <p>Nurturing independent, compassionate leaders ready to blossom anywhere.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Wave Divider: To Cream Section -->
+  <div class="wave-divider wave-from-white wave-to-cream" aria-hidden="true">
+    <div class="wave-track">
+      <div class="wave-layer wave-back">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,55 C 240,25 560,90 840,40 C 1060,0 1260,80 1440,55 C 1680,25 2000,90 2280,40 C 2500,0 2700,80 2880,55 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-mid">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,42 C 200,85 450,10 700,60 C 950,105 1200,15 1440,42 C 1640,85 1890,10 2140,60 C 2390,105 2640,15 2880,42 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-front">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,30 C 280,80 520,5 780,50 C 1040,95 1240,15 1440,30 C 1720,80 1960,5 2220,50 C 2480,95 2680,15 2880,30 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SECTION 05: WHY LITTLE FLOWER ACADEMY?
+       ======================================================================== -->
+  <section class="section-wrapper why-us-section" id="why-us">
+    <div class="container">
+      <div class="section-header reveal-fade-up">
+        <div class="section-eyebrow">
+          <span>🌸</span> Why Little Flower Academy
+        </div>
+        <h2 class="section-title">A Nurturing Space to Grow</h2>
+        <p class="section-subtitle">
+          A place where little hearts blossom. Four core pillars designed to make every child feel cherished, encouraged, and inspired every single day.
+        </p>
+      </div>
+
+      <div class="why-us-grid">
+        <!-- Feature 1: Child-Centric Learning -->
+        <div class="why-feature-card reveal-fade-up">
+          <div class="feature-icon-wrapper">
+            <img src="images/feature-icon-compass.png" alt="Compass icon for Child-Centric Learning" width="180" height="118" loading="lazy">
+          </div>
+          <h3 class="feature-title">Child-Centric Learning</h3>
+          <p class="feature-desc">
+            Guided exploration at their own pace. Every child receives personalized attention, customized pacing, and warm encouragement according to their unique style.
+          </p>
+        </div>
+
+        <!-- Feature 2: Safe & Caring Environment -->
+        <div class="why-feature-card reveal-fade-up delay-100">
+          <div class="feature-icon-wrapper">
+            <img src="images/feature-icon-shield.png" alt="Shield with heart icon for Safe and Caring Environment" width="200" height="130" loading="lazy">
+          </div>
+          <h3 class="feature-title">Safe & Caring Environment</h3>
+          <p class="feature-desc">
+            A secure, friendly, and inclusive space. Certified safety protocols, emotionally intelligent educators, and a welcoming second-home atmosphere.
+          </p>
+        </div>
+
+        <!-- Feature 3: Holistic Development -->
+        <div class="why-feature-card reveal-fade-up delay-200">
+          <div class="feature-icon-wrapper">
+            <img src="images/feature-icon-plant.png" alt="Growing plant in pot icon for Holistic Development" width="195" height="130" loading="lazy">
+          </div>
+          <h3 class="feature-title">Holistic Development</h3>
+          <p class="feature-desc">
+            Mind, body, creativity, and social skills nurtured together in balanced harmony. Preparing well-rounded children for both academic and personal life.
+          </p>
+        </div>
+
+        <!-- Feature 4: Experienced Educators -->
+        <div class="why-feature-card reveal-fade-up delay-300">
+          <div class="feature-icon-wrapper">
+            <img src="images/feature-icon-mountain.png" alt="Summit flag icon for Experienced Educators" width="185" height="118" loading="lazy">
+          </div>
+          <h3 class="feature-title">Experienced Educators</h3>
+          <p class="feature-desc">
+            Supportive mentors for every learning step. Our educators hold specialized certifications in early childhood development and empathetic guidance.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Wave Divider: Why Us to Activities -->
+  <div class="wave-divider wave-from-cream wave-to-white" aria-hidden="true">
+    <div class="wave-track">
+      <div class="wave-layer wave-back">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,55 C 240,25 560,90 840,40 C 1060,0 1260,80 1440,55 C 1680,25 2000,90 2280,40 C 2500,0 2700,80 2880,55 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-mid">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,42 C 200,85 450,10 700,60 C 950,105 1200,15 1440,42 C 1640,85 1890,10 2140,60 C 2390,105 2640,15 2880,42 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-front">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,30 C 280,80 520,5 780,50 C 1040,95 1240,15 1440,30 C 1720,80 1960,5 2220,50 C 2480,95 2680,15 2880,30 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SECTION 06: THE EXPLORATION LAB (ACTIVITIES)
+       ======================================================================== -->
+  <section class="section-wrapper activities-section" id="activities">
+    <div class="container">
+      <div class="section-header reveal-fade-up">
+        <div class="section-eyebrow">
+          <span>🔭</span> Our Activities
+        </div>
+        <h2 class="section-title">The Exploration Lab</h2>
+        <p class="section-subtitle">
+          Hands-on activities that turn curiosity into real learning experiences. Learning happens everywhere — from messy paint studios to outdoor discovery trails.
+        </p>
+      </div>
+
+      <!-- Exploration Lab Banner with Camping Tent & Telescope Visual -->
+      <div class="exploration-lab-banner reveal-scale-up">
+        <div class="lab-banner-content">
+          <h3>Little Explorers, Endless Discoveries</h3>
+          <p>
+            Equipped with observation telescopes, interactive nature journals, and building workshops, our Exploration Lab invites children to hypothesize, build, and celebrate the world around them.
+          </p>
+          <a href="#contact" class="btn btn-primary" style="width: fit-content;">
+            View Activity Schedule →
+          </a>
+        </div>
+
+        <div class="lab-tent-visual">
+          <img
+            src="images/exploration-tent.png"
+            alt="Cozy exploration tent with glowing lantern, stack of colorful books, globe, telescope looking at stars"
+            width="450"
+            height="170"
+            loading="lazy"
+          >
+        </div>
+      </div>
+
+      <!-- Activity Photos Gallery -->
+      <div class="activity-gallery-grid">
+        <!-- Photo 1: Creative Arts -->
+        <div class="activity-photo-card reveal-fade-up">
+          <div class="activity-photo-wrapper">
+            <img src="images/activity-creative-arts.png" alt="Young girl smiling while painting sunshine and flowers on an easel" width="228" height="190" loading="lazy">
+            <span class="activity-badge">Art & Imagination</span>
+          </div>
+          <div class="activity-card-body">
+            <div>
+              <h4>Creative Arts</h4>
+              <p>Watercolors, tactile clay shaping, and open-ended collage that let self-expression flow freely without fear of mistakes.</p>
+            </div>
+            <span style="font-size:0.85rem; font-weight:700; color:var(--color-primary);">Daily 10:00 AM – 11:30 AM</span>
+          </div>
+        </div>
+
+        <!-- Photo 2: Skill Building -->
+        <div class="activity-photo-card reveal-fade-up delay-100">
+          <div class="activity-photo-wrapper">
+            <img src="images/activity-skill-building.png" alt="Young boy focused on stacking colorful wooden building blocks" width="222" height="190" loading="lazy">
+            <span class="activity-badge">Tactile & Logic</span>
+          </div>
+          <div class="activity-card-body">
+            <div>
+              <h4>Skill Building</h4>
+              <p>Tactile wooden block architecture, balance puzzles, and spatial reasoning that build foundational problem-solving mastery.</p>
+            </div>
+            <span style="font-size:0.85rem; font-weight:700; color:var(--color-primary);">Daily 1:00 PM – 2:30 PM</span>
+          </div>
+        </div>
+
+        <!-- Photo 3: Outdoor Play -->
+        <div class="activity-photo-card reveal-fade-up delay-200">
+          <div class="activity-photo-wrapper">
+            <img src="images/activity-outdoor-play.png" alt="Two young boys running and playing soccer together on a lush green lawn" width="242" height="190" loading="lazy">
+            <span class="activity-badge">Movement & Nature</span>
+          </div>
+          <div class="activity-card-body">
+            <div>
+              <h4>Outdoor Play</h4>
+              <p>Meadow obstacle trails, team soccer, sensory garden walks, and fresh-air games that boost physical vigor and teamwork.</p>
+            </div>
+            <span style="font-size:0.85rem; font-weight:700; color:var(--color-primary);">Twice Daily Sessions</span>
+          </div>
+        </div>
+
+        <!-- Activity Checklist Card -->
+        <div class="activity-checklist-box reveal-fade-up delay-300">
+          <h4 class="checklist-title">
+            <span>📋</span> What We Nurture
+          </h4>
+          <div class="checklist-items-list">
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.8" fill="none">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Creative Arts</span>
+            </div>
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.8" fill="none">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Outdoor Play</span>
+            </div>
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.8" fill="none">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Skill Building</span>
+            </div>
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.8" fill="none">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Group Learning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Wave Divider: To Mint Section -->
+  <div class="wave-divider wave-from-white wave-to-mint" aria-hidden="true">
+    <div class="wave-track">
+      <div class="wave-layer wave-back">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,55 C 240,25 560,90 840,40 C 1060,0 1260,80 1440,55 C 1680,25 2000,90 2280,40 C 2500,0 2700,80 2880,55 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-mid">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,42 C 200,85 450,10 700,60 C 950,105 1200,15 1440,42 C 1640,85 1890,10 2140,60 C 2390,105 2640,15 2880,42 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-front">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,30 C 280,80 520,5 780,50 C 1040,95 1240,15 1440,30 C 1720,80 1960,5 2220,50 C 2480,95 2680,15 2880,30 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SECTION 07: OUR APPROACH — PROGRESSION PATHWAY
+       ======================================================================== -->
+  <section class="section-wrapper approach-section" id="approach">
+    <div class="container">
+      <div class="section-header reveal-fade-up">
+        <div class="section-eyebrow">
+          <span>🧭</span> Our Approach
+        </div>
+        <h2 class="section-title">More Than Learning. A Journey of Growing.</h2>
+        <p class="section-subtitle">
+          A winding illustrated pathway that guides every child through four continuous stages of intellectual and personal confidence.
+        </p>
+      </div>
+
+      <div class="approach-steps-grid">
+        <!-- Step 01 -->
+        <div class="approach-step-card reveal-fade-up">
+          <div class="step-num-badge">01</div>
+          <h3 class="step-title">Discover</h3>
+          <p class="step-desc">
+            Children explore new ideas freely. Guided by wonder and spontaneous questioning, they discover that learning is an exciting journey of endless curiosity.
+          </p>
+        </div>
+
+        <!-- Step 02 -->
+        <div class="approach-step-card reveal-fade-up delay-100">
+          <div class="step-num-badge">02</div>
+          <h3 class="step-title">Experience</h3>
+          <p class="step-desc">
+            Children learn through tactile activities and real sensory experiences. They touch, test, experiment, and collaborate in supportive small group circles.
+          </p>
+        </div>
+
+        <!-- Step 03 -->
+        <div class="approach-step-card reveal-fade-up delay-200">
+          <div class="step-num-badge">03</div>
+          <h3 class="step-title">Create</h3>
+          <p class="step-desc">
+            Children experiment and express themselves through creative projects, stories, block architecture, and art without rigid constraints.
+          </p>
+        </div>
+
+        <!-- Step 04 -->
+        <div class="approach-step-card reveal-fade-up delay-300">
+          <div class="step-num-badge">04</div>
+          <h3 class="step-title">Grow</h3>
+          <p class="step-desc">
+            Children build confidence, communication habits, and social empathy, blossoming into resilient thinkers who love school and welcome challenges.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Wave Divider: Approach to Testimonials -->
+  <div class="wave-divider wave-from-mint wave-to-white" aria-hidden="true">
+    <div class="wave-track">
+      <div class="wave-layer wave-back">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,55 C 240,25 560,90 840,40 C 1060,0 1260,80 1440,55 C 1680,25 2000,90 2280,40 C 2500,0 2700,80 2880,55 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-mid">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,42 C 200,85 450,10 700,60 C 950,105 1200,15 1440,42 C 1640,85 1890,10 2140,60 C 2390,105 2640,15 2880,42 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-front">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,30 C 280,80 520,5 780,50 C 1040,95 1240,15 1440,30 C 1720,80 1960,5 2220,50 C 2480,95 2680,15 2880,30 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SECTION 08: PARENT TESTIMONIALS CAROUSEL
+       ======================================================================== -->
+  <section class="section-wrapper testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal-fade-up">
+        <div class="section-eyebrow">
+          <span>💬</span> Parent Voices
+        </div>
+        <h2 class="section-title">From Our Learning Family</h2>
+        <p class="section-subtitle">
+          Little smiles, happy parents. Hear genuine feedback from families whose children bloom in our caring environment.
+        </p>
+      </div>
+
+      <div class="carousel-outer-wrapper reveal-fade-up">
+        <div class="carousel-viewport">
+          <div class="carousel-track" id="testimonialTrack">
+            <!-- Slide 1: Priya Raman -->
+            <div class="testimonial-slide">
+              <div class="quote-icon-badge">“</div>
+              <p class="testimonial-quote-text">
+                Little Flower Academy has been a wonderful experience for our child. The teachers are caring, and the learning approach is so much fun! He wakes up every morning excited to go to school.
+              </p>
+              <div class="testimonial-author-row">
+                <div class="author-info-group">
+                  <div class="author-avatar">
+                    <img src="images/avatar-priya.png" alt="Priya Raman, Parent at Little Flower Academy" width="50" height="50">
+                  </div>
+                  <div class="author-meta">
+                    <h5>Priya Raman</h5>
+                    <p>Parent of 5-year-old (Foundational Skills)</p>
+                  </div>
+                </div>
+                <div class="star-rating" aria-label="5 out of 5 stars">
+                  ★★★★★
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2: David & Sarah -->
+            <div class="testimonial-slide">
+              <div class="quote-icon-badge">“</div>
+              <p class="testimonial-quote-text">
+                The balance between gentle care and stimulating exploration is unmatched. Our toddler was initially shy, but within weeks blossomed into a confident, chatty explorer. The educators treat every child like family.
+              </p>
+              <div class="testimonial-author-row">
+                <div class="author-info-group">
+                  <div class="author-avatar" style="background:#FFE6B8; display:flex; align-items:center; justify-content:center; font-size:1.4rem;">
+                    👨‍👩‍👧
+                  </div>
+                  <div class="author-meta">
+                    <h5>David & Sarah Vance</h5>
+                    <p>Parents of 3-year-old (Early Learning)</p>
+                  </div>
+                </div>
+                <div class="star-rating" aria-label="5 out of 5 stars">
+                  ★★★★★
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3: Anita & Marcus -->
+            <div class="testimonial-slide">
+              <div class="quote-icon-badge">“</div>
+              <p class="testimonial-quote-text">
+                The STEM Discoverers and Creative Arts programs have ignited our daughter's fascination with science and astronomy. She comes home eager to share what she investigated with the telescope!
+              </p>
+              <div class="testimonial-author-row">
+                <div class="author-info-group">
+                  <div class="author-avatar" style="background:#E2F0D9; display:flex; align-items:center; justify-content:center; font-size:1.4rem;">
+                    🌟
+                  </div>
+                  <div class="author-meta">
+                    <h5>Anita & Marcus Roy</h5>
+                    <p>Parents of 8-year-old (STEM Discoverers)</p>
+                  </div>
+                </div>
+                <div class="star-rating" aria-label="5 out of 5 stars">
+                  ★★★★★
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carousel Nav Buttons & Dots -->
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="testimonialPrev" aria-label="Previous Testimonial">
+            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <div class="carousel-dots">
+            <span class="carousel-dot active" data-slide="0" aria-label="Slide 1"></span>
+            <span class="carousel-dot" data-slide="1" aria-label="Slide 2"></span>
+            <span class="carousel-dot" data-slide="2" aria-label="Slide 3"></span>
+          </div>
+
+          <button class="carousel-btn" id="testimonialNext" aria-label="Next Testimonial">
+            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Wave Divider: To Cream Section -->
+  <div class="wave-divider wave-from-white wave-to-cream" aria-hidden="true">
+    <div class="wave-track">
+      <div class="wave-layer wave-back">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,55 C 240,25 560,90 840,40 C 1060,0 1260,80 1440,55 C 1680,25 2000,90 2280,40 C 2500,0 2700,80 2880,55 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-mid">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,42 C 200,85 450,10 700,60 C 950,105 1200,15 1440,42 C 1640,85 1890,10 2140,60 C 2390,105 2640,15 2880,42 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-front">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,30 C 280,80 520,5 780,50 C 1040,95 1240,15 1440,30 C 1720,80 1960,5 2220,50 C 2480,95 2680,15 2880,30 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SECTION 09: FINAL CTA — THE JOURNEY BEGINS HERE
+       ======================================================================== -->
+  <section class="section-wrapper cta-section" id="enroll">
+    <div class="container">
+      <div class="cta-storybook-card reveal-fade-up">
+        <h2 class="cta-title">Ready to Begin the Journey?</h2>
+        <p class="cta-subtitle">
+          Join Little Flower Academy and give your child a joyful start to a lifelong love of learning. Every big dream begins with a little step.
+        </p>
+
+        <div class="cta-buttons-row">
+          <button class="btn btn-primary open-enroll-modal">
+            Enroll Now
+            <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.2" fill="none">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+
+          <a href="#contact" class="btn btn-secondary">
+            Schedule a Campus Tour
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Storybook Landscape Scene with Hot Air Balloon & Hill School -->
+    <div class="cta-landscape-stage">
+      <div class="cta-balloon-element animate-balloon" id="ctaBalloon" role="button" tabindex="0" aria-label="Interactive hot-air balloon. Click to float!" title="Click to float! 🎈">
+        <img
+          src="images/hot-air-balloon.png"
+          alt="Two cheerful children waving from the wicker basket of a colorful hot-air balloon"
+          width="340"
+          height="276"
+          loading="lazy"
+        >
+      </div>
+
+      <div class="cta-school-element">
+        <img
+          src="images/school-hill.png"
+          alt="Little Flower Academy schoolhouse on a gentle rolling green hill with a winding pathway"
+          width="720"
+          height="317"
+          loading="lazy"
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Wave Divider: To Footer Purple Section -->
+  <div class="wave-divider wave-from-cta wave-to-purple" aria-hidden="true">
+    <div class="wave-track">
+      <div class="wave-layer wave-back">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,55 C 240,25 560,90 840,40 C 1060,0 1260,80 1440,55 C 1680,25 2000,90 2280,40 C 2500,0 2700,80 2880,55 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-mid">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,42 C 200,85 450,10 700,60 C 950,105 1200,15 1440,42 C 1640,85 1890,10 2140,60 C 2390,105 2640,15 2880,42 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-front">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path d="M 0,30 C 280,80 520,5 780,50 C 1040,95 1240,15 1440,30 C 1720,80 1960,5 2220,50 C 2480,95 2680,15 2880,30 L 2880,120 L 0,120 Z"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SECTION 10: FOOTER
+       ======================================================================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand-col">
+          <div class="brand-logo" style="filter: brightness(1.2);">
+            <div class="logo-symbol">
+              <svg viewBox="0 0 32 32" fill="none" width="26" height="26">
+                <path d="M4 23C7.5 21.5 12 21.5 16 23.5C20 21.5 24.5 21.5 28 23V9C24.5 7.5 20 7.5 16 9.5C12 7.5 7.5 7.5 4 9V23Z" fill="#FFF9EE" stroke="#48215F" stroke-width="1.8"/>
+                <circle cx="16" cy="7" r="2.2" fill="#FFC94A"/>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-title" style="color: #FFFFFF;">Little Flower</span>
+              <span class="brand-subtitle" style="color: #FFC94A;">Academy</span>
+            </div>
+          </div>
+          <p>
+            Planting Little Dreams, Growing Bright Futures. An inspiring, joyful educational community nurturing children ages 2 to 10+.
+          </p>
+          <div class="footer-social-links">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#241733"></polygon></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-col-title">Quick Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#philosophy">Our Philosophy</a></li>
+            <li><a href="#programs">Learning Journey</a></li>
+            <li><a href="#why-us">Why Little Flower</a></li>
+            <li><a href="#activities">Exploration Lab</a></li>
+            <li><a href="#testimonials">Parent Reviews</a></li>
+          </ul>
+        </div>
+
+        <!-- Programs -->
+        <div>
+          <h4 class="footer-col-title">Our Programs</h4>
+          <ul class="footer-links-list">
+            <li><a href="#programs" data-program="early">Early Learning (2–4 Yrs)</a></li>
+            <li><a href="#programs" data-program="foundational">Foundational Skills (4–6 Yrs)</a></li>
+            <li><a href="#programs" data-program="creative">Creative Explorers (6–8 Yrs)</a></li>
+            <li><a href="#programs" data-program="stem">STEM Discoverers (8+ Yrs)</a></li>
+            <li><a href="#activities">Weekend Nature Trails</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Hours -->
+        <div>
+          <h4 class="footer-col-title">Contact & Visit</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>124 Meadow Blossom Way, Sunnyvale, CA 94086</span>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span>(555) 349-2810</span>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>hello@littlefloweracademy.edu</span>
+            </li>
+          </ul>
+
+          <div class="footer-newsletter-box">
+            <span style="font-size:0.85rem; color:#B5AAC7; font-weight:600;">Join Our Parent Newsletter</span>
+            <form class="newsletter-form" id="newsletterForm">
+              <input type="email" class="newsletter-input" placeholder="Enter your email" required aria-label="Email Address">
+              <button type="submit" class="newsletter-btn">Join</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <span>© 2026 Little Flower Academy. All Rights Reserved.</span>
+        <span>Planting Little Dreams, Growing Bright Futures.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       MODAL 1: ENROLLMENT / PARENT ENQUIRY MODAL
+       ======================================================================== -->
+  <div class="modal-overlay" id="enrollModal" role="dialog" aria-modal="true" aria-labelledby="enrollModalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close-btn" aria-label="Close Modal">
+        <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <h3 id="enrollModalTitle">Begin Your Child's Journey</h3>
+        <p>Complete this quick form to schedule a private tour and receive our admissions packet.</p>
+      </div>
+
+      <form class="enquiry-form" id="enquiryForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="parentName">Parent / Guardian Name *</label>
+            <input type="text" id="parentName" class="form-control" placeholder="e.g. Sarah Jenkins" required>
+          </div>
+          <div class="form-group">
+            <label for="parentEmail">Email Address *</label>
+            <input type="email" id="parentEmail" class="form-control" placeholder="e.g. sarah@example.com" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="parentPhone">Phone Number *</label>
+            <input type="tel" id="parentPhone" class="form-control" placeholder="e.g. (555) 234-5678" required>
+          </div>
+          <div class="form-group">
+            <label for="childAge">Child's Age / Grade</label>
+            <input type="text" id="childAge" class="form-control" placeholder="e.g. 4 Years Old">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="enquiryProgram">Interested Program *</label>
+          <select id="enquiryProgram" class="form-control" required>
+            <option value="">Select a Program</option>
+            <option value="early">Early Learning (2 – 4 Years)</option>
+            <option value="foundational">Foundational Skills (4 – 6 Years)</option>
+            <option value="creative">Creative Explorers (6 – 8 Years)</option>
+            <option value="stem">STEM Discoverers (8+ Years)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="enquiryMessage">Questions or Special Notes</label>
+          <textarea id="enquiryMessage" class="form-control" placeholder="Tell us about your child's favorite activities or questions..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 8px;">
+          Submit Application Enquiry →
+        </button>
+
+        <div class="form-status-msg" id="formStatusMsg"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 2: PROGRAM DETAILS MODAL (FOR STEPPING STONES)
+       ======================================================================== -->
+  <div class="modal-overlay" id="programModal" role="dialog" aria-modal="true" aria-labelledby="programModalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close-btn" aria-label="Close Modal">
+        <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <span class="milestone-age-tag" id="programModalAge">Age Group</span>
+        <h3 id="programModalTitle">Program Title</h3>
+        <p id="programModalTagline" style="font-weight: 600; color: var(--color-primary);"></p>
+      </div>
+
+      <div style="margin: 20px 0; text-align: left;">
+        <h4 style="font-family: var(--font-heading); color: var(--color-primary); margin-bottom: 10px;">Curriculum Highlights</h4>
+        <ul id="programModalHighlights" style="display: flex; flex-direction: column; gap: 8px; font-size: 0.95rem; color: var(--color-text-muted);">
+        </ul>
+      </div>
+
+      <div style="background: var(--color-warm-cream); border-radius: var(--radius-sm); padding: 14px 18px; margin-bottom: 24px; text-align: left;">
+        <span style="font-size: 0.85rem; font-weight: 700; color: var(--color-primary); display: block; margin-bottom: 4px;">Schedule & Hours:</span>
+        <p id="programModalSchedule" style="font-size: 0.92rem; color: var(--color-text-muted);"></p>
+      </div>
+
+      <button class="btn btn-primary" id="programModalEnrollBtn" style="width: 100%;">
+        Enroll in This Program →
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 3: OUR STORY / CAMPUS TOUR MODAL
+       ======================================================================== -->
+  <div class="modal-overlay" id="storyModal" role="dialog" aria-modal="true" aria-labelledby="storyModalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close-btn" aria-label="Close Modal">
+        <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <h3 id="storyModalTitle">The Little Flower Story</h3>
+        <p>"Don't just design a school. Design a little world where learning comes alive."</p>
+      </div>
+
+      <div style="text-align: left; color: var(--color-text-muted); font-size: 0.98rem; line-height: 1.7; display: flex; flex-direction: column; gap: 14px; margin-bottom: 24px;">
+        <p>
+          Founded on the simple belief that childhood is a sanctuary of imagination, <strong>Little Flower Academy</strong> was created by educators and parents seeking something better than conventional rote memorization.
+        </p>
+        <p>
+          Here, children step onto winding garden paths, climb into the cozy branches of our Learning Tree, and gaze at distant constellations through real telescopes. We combine rigorous foundational academic preparation with joyful play, emotional mindfulness, and hands-on discovery.
+        </p>
+        <div style="background: var(--color-mint-light); border-left: 4px solid var(--color-botanical-green); padding: 12px 18px; border-radius: var(--radius-xs);">
+          <em>"A child educated only at school is an uneducated child. At Little Flower, the world is our classroom."</em>
+        </div>
+      </div>
+
+      <button class="btn btn-primary open-enroll-modal" style="width: 100%;">
+        Schedule an In-Person Campus Visit →
+      </button>
+    </div>
+  </div>
+
+  <!-- JavaScript Modules -->
+  <script type="module" src="js/animations.js"></script>
+  <script type="module" src="js/interactions.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
+
